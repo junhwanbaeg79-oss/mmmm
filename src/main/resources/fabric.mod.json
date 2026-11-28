@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "telekinesis",
+  "version": "${version}",
+  "name": "Telekinesis",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.telekinesis.TelekinesisMod"
+    ],
+    "client": [
+      "com.example.telekinesis.TelekinesisClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "fabric-api": "*"
+  }
+}
